@@ -196,9 +196,9 @@ packages/jose-decryptor/
 > { "userId": 123, "name": "Alice", "role": "admin" }
 > ```
 
-![Invocación exitosa de jose-decryptor](docs/decryptor-demo.png)
+![Invocación exitosa de jose-decryptor](../../docs/jose-decryptor.png)
 
-> 📸 Reemplazar `docs/decryptor-demo.png` con una captura real tras el despliegue en AWS.
+
 
 ---
 

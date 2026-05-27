@@ -3,3 +3,5 @@ dist/*.zip
 .env
 coverage/
 *.log
+.aws-sam/
+keys/

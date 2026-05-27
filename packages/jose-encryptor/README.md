@@ -205,9 +205,12 @@ packages/jose-encryptor/
 > .[tag]
 > ```
 
-![Invocación exitosa de jose-encryptor](docs/encryptor-demo.png)
+![Invocación exitosa de jose-encryptor](../../docs/jose-encryptor.png)
 
-> 📸 Reemplazar `docs/encryptor-demo.png` con una captura real tras el despliegue en AWS.
+## Evidencia de tests unitarios
+
+![Resultado exitoso de npm test](../../docs/test.png)
+
 
 ---
 
