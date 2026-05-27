@@ -1,0 +1,24 @@
+AWSTemplateFormatVersion: '2010-09-09'
+Transform: AWS::Serverless-2016-10-31
+
+Resources:
+
+  JoseEncryptorFunction:
+    Type: AWS::Serverless::Function
+    Properties:
+      FunctionName: jose-encryptor
+      Runtime: nodejs20.x
+      CodeUri: packages/jose-encryptor/
+      Handler: src/handler.handler
+      MemorySize: 128
+      Timeout: 10
+
+  JoseDecryptorFunction:
+    Type: AWS::Serverless::Function
+    Properties:
+      FunctionName: jose-decryptor
+      Runtime: nodejs20.x
+      CodeUri: packages/jose-decryptor/
+      Handler: src/handler.handler
+      MemorySize: 128
+      Timeout: 10

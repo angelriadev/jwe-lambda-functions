@@ -1,0 +1,32 @@
+{
+  "name": "shared",
+  "version": "1.0.0",
+  "description": "Shared utilities for JWE Lambda functions",
+  "main": "src/index.js",
+  "type": "commonjs",
+  "scripts": {
+    "test": "jest --coverage",
+    "test:watch": "jest --watch"
+  },
+  "dependencies": {
+    "jose": "^5.9.6",
+    "@aws-sdk/client-secrets-manager": "^3.699.0"
+  },
+  "devDependencies": {
+    "jest": "^29.7.0"
+  },
+  "jest": {
+    "testEnvironment": "node",
+    "coverageThreshold": {
+      "global": {
+        "branches": 80
+      }
+    },
+    "collectCoverageFrom": [
+      "src/**/*.js"
+    ]
+  },
+  "engines": {
+    "node": ">=20.0.0"
+  }
+}
